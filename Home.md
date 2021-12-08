@@ -5,5 +5,18 @@ A lot of the set up was inspired by this article https://medium.com/@ls12styler/
 Found some useful stuff in here https://mendo.zone/fun/neovim-setup-haskell/
 
 To allow Mac OS Docker Desktop auto complete docker commands and options https://docs.docker.com/desktop/mac/#zsh along with this blog resource when it didn't work https://daten-und-bass.io/blog/fixing-docker-command-auto-completion-in-mac-os-catalina/
+```
+# again: directories adapted to Catalina's default zsh installation, not e.g. via homebrew which is /usr/local/share/zsh/site-functions/
+
+mkdir -p ~/.zsh/completion
+ln -s /Applications/Docker.app/Contents/Resources/etc/docker.zsh-completion ~/.zsh/completion/_docker
+ln -s /Applications/Docker.app/Contents/Resources/etc/docker-machine.zsh-completion ~/.zsh/completion/_docker-machine
+ln -s /Applications/Docker.app/Contents/Resources/etc/docker-compose.zsh-completion ~/.zsh/completion/_docker-compose
+```
+```
+autoload -Uz compinit
+fpath=(~/.zsh/completion $fpath)
+compinit -I
+```
 
 To allow docker command auto completion while being inside of a docker zsh shell https://docs.docker.com/compose/completion/#zsh
