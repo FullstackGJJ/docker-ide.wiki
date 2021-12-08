@@ -4,4 +4,4 @@ A lot of the set up was inspired by this article https://medium.com/@ls12styler/
 
 Found some useful stuff in here https://mendo.zone/fun/neovim-setup-haskell/
 
-To allow Mac OS Docker Desktop auto complete docker commands and options https://gist.github.com/rkuzsma/4f8c1354a9ea67fb3ca915b50e131d1c
+To allow Mac OS Docker Desktop auto complete docker commands and options https://docs.docker.com/desktop/mac/#zsh along with this blog resource when it didn't work https://daten-und-bass.io/blog/fixing-docker-command-auto-completion-in-mac-os-catalina/
