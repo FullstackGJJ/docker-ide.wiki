@@ -13,10 +13,5 @@ ln -s /Applications/Docker.app/Contents/Resources/etc/docker.zsh-completion ~/.z
 ln -s /Applications/Docker.app/Contents/Resources/etc/docker-machine.zsh-completion ~/.zsh/completion/_docker-machine
 ln -s /Applications/Docker.app/Contents/Resources/etc/docker-compose.zsh-completion ~/.zsh/completion/_docker-compose
 ```
-```
-autoload -Uz compinit
-fpath=(~/.zsh/completion $fpath)
-compinit -I
-```
 
 To allow docker command auto completion while being inside of a docker zsh shell https://docs.docker.com/compose/completion/#zsh
