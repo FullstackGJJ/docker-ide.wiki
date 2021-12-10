@@ -16,4 +16,4 @@ ln -s /Applications/Docker.app/Contents/Resources/etc/docker-compose.zsh-complet
 
 To allow docker command auto completion while being inside of a docker zsh shell https://docs.docker.com/compose/completion/#zsh
 
-Began exploring this for ReactJS typescript/javascript development https://thoughtbot.com/blog/modern-typescript-and-react-development-in-vim
+Began exploring this for ReactJS typescript/javascript development been working great so far https://thoughtbot.com/blog/modern-typescript-and-react-development-in-vim
