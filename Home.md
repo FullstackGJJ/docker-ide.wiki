@@ -19,3 +19,5 @@ To allow docker command auto completion while being inside of a docker zsh shell
 Began exploring this for ReactJS typescript/javascript development been working great so far https://thoughtbot.com/blog/modern-typescript-and-react-development-in-vim
 
 Exploring this for Ruby development in vim https://www.vimfromscratch.com/articles/vim-for-ruby-and-rails-in-2019
+
+Interesting idea about using ack.vim and ripgrep vs the vanilla grep https://www.freecodecamp.org/news/how-to-search-project-wide-vim-ripgrep-ack/
