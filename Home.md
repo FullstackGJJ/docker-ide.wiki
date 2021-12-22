@@ -4,6 +4,8 @@ A lot of the set up was inspired by this article https://medium.com/@ls12styler/
 
 Simple code snippet that helped me figure out how to add user instead of doing everything as root in container https://gist.github.com/avishayp/33fcee06ee440524d21600e2e817b6b7
 
+More explanation about adding non root user to container https://engineering.bitnami.com/articles/why-non-root-containers-are-important-for-security.html
+
 Found some useful stuff in here https://mendo.zone/fun/neovim-setup-haskell/
 
 To allow Mac OS Docker Desktop auto complete docker commands and options https://docs.docker.com/desktop/mac/#zsh along with this blog resource when it didn't work https://daten-und-bass.io/blog/fixing-docker-command-auto-completion-in-mac-os-catalina/
