@@ -21,3 +21,5 @@ Began exploring this for ReactJS typescript/javascript development been working 
 Exploring this for Ruby development in vim https://www.vimfromscratch.com/articles/vim-for-ruby-and-rails-in-2019
 
 Interesting idea about using ack.vim and ripgrep vs the vanilla grep https://www.freecodecamp.org/news/how-to-search-project-wide-vim-ripgrep-ack/
+
+Possibly useful guide on using coc.vim https://dev.to/rajikaimal/vim-auto-completion-with-coc-nvim-ie3
