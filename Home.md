@@ -2,7 +2,7 @@ Welcome to the docker-ide wiki!
 
 A lot of the set up was inspired by this article https://medium.com/@ls12styler/docker-as-an-integrated-development-environment-95bc9b01d2c1
 
-Simple code snippet that helped me figure out how to add user instead of doing everything as root in container https://gist.github.com/avishayp/33fcee06ee440524d21600e2e817b6b7
+Simple code snippet that helped me figure out how to add user instead of doing everything as root in container https://gist.github.com/avishayp/33fcee06ee440524d21600e2e817b6b7 (along with adding user default shell to be zsh https://askubuntu.com/questions/1013117/i-use-zsh-as-my-regular-user-but-when-i-use-root-my-shell-is-bash-how-can-i-us)
 
 More explanation about adding non root user to container https://engineering.bitnami.com/articles/why-non-root-containers-are-important-for-security.html
 
