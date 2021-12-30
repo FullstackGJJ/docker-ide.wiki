@@ -27,3 +27,5 @@ Exploring this for Ruby development in vim https://www.vimfromscratch.com/articl
 Interesting idea about using ack.vim and ripgrep vs the vanilla grep https://www.freecodecamp.org/news/how-to-search-project-wide-vim-ripgrep-ack/
 
 Possibly useful guide on using coc.vim https://dev.to/rajikaimal/vim-auto-completion-with-coc-nvim-ie3
+
+Post about how to make window swapping in tmux easier https://superuser.com/questions/343572/how-do-i-reorder-tmux-windows
