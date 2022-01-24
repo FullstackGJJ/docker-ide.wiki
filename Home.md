@@ -29,3 +29,5 @@ Interesting idea about using ack.vim and ripgrep vs the vanilla grep https://www
 Possibly useful guide on using coc.vim https://dev.to/rajikaimal/vim-auto-completion-with-coc-nvim-ie3
 
 Post about how to make window swapping in tmux easier https://superuser.com/questions/343572/how-do-i-reorder-tmux-windows
+
+Possible resource on running GUI apps from docker containers https://www.cloudsavvyit.com/10520/how-to-run-gui-applications-in-a-docker-container/
