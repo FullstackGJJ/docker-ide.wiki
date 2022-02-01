@@ -31,3 +31,5 @@ Possibly useful guide on using coc.vim https://dev.to/rajikaimal/vim-auto-comple
 Post about how to make window swapping in tmux easier https://superuser.com/questions/343572/how-do-i-reorder-tmux-windows
 
 Possible resource on running GUI apps from docker containers https://www.cloudsavvyit.com/10520/how-to-run-gui-applications-in-a-docker-container/
+
+VIM plugin for managing windows and tabs (especially useful for checking out different branches and need to look at different things) https://github.com/tpope/vim-obsession
