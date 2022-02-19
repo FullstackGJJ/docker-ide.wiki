@@ -33,3 +33,5 @@ Post about how to make window swapping in tmux easier https://superuser.com/ques
 Possible resource on running GUI apps from docker containers https://www.cloudsavvyit.com/10520/how-to-run-gui-applications-in-a-docker-container/
 
 VIM plugin for managing windows and tabs (especially useful for checking out different branches and need to look at different things) https://github.com/tpope/vim-obsession
+
+Using native LSP for NVIM https://www.chrisatmachine.com/Neovim/27-native-lsp/
