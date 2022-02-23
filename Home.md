@@ -35,3 +35,5 @@ Possible resource on running GUI apps from docker containers https://www.cloudsa
 VIM plugin for managing windows and tabs (especially useful for checking out different branches and need to look at different things) https://github.com/tpope/vim-obsession
 
 Using native LSP for NVIM https://www.chrisatmachine.com/Neovim/27-native-lsp/
+
+Some cool resources for nvim https://www.notonlycode.org/neovim-lua-config/
