@@ -37,3 +37,5 @@ VIM plugin for managing windows and tabs (especially useful for checking out dif
 Using native LSP for NVIM https://www.chrisatmachine.com/Neovim/27-native-lsp/
 
 Some cool resources for nvim https://www.notonlycode.org/neovim-lua-config/
+
+Can write nvim plugins in aniseed that becomes lua code https://github.com/Olical/aniseed
