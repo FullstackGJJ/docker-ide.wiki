@@ -45,3 +45,5 @@ Conjure can be used to write Scheme code in nvim https://github.com/Olical/conju
 Readline programs can use vi mode keys (https://stackoverflow.com/questions/537522/standard-python-interpreter-has-a-vi-command-mode) (http://tiswww.case.edu/php/chet/readline/rluserman.html#SEC22)
 
 True vim functionality in shell https://github.com/ardagnir/athame
+
+VI in ZSH https://dougblack.io/words/zsh-vi-mode.html
