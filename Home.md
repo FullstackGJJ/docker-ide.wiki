@@ -41,3 +41,5 @@ Some cool resources for nvim https://www.notonlycode.org/neovim-lua-config/
 Can write nvim plugins in aniseed that becomes lua code https://github.com/Olical/aniseed
 
 Conjure can be used to write Scheme code in nvim https://github.com/Olical/conjure
+
+Readline programs can use vi mode keys (https://stackoverflow.com/questions/537522/standard-python-interpreter-has-a-vi-command-mode) (http://tiswww.case.edu/php/chet/readline/rluserman.html#SEC22)
