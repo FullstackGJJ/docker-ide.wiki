@@ -47,3 +47,5 @@ Readline programs can use vi mode keys (https://stackoverflow.com/questions/5375
 True vim functionality in shell https://github.com/ardagnir/athame
 
 VI in ZSH https://dougblack.io/words/zsh-vi-mode.html
+
+Opening emacs in WSL2 https://emacsredux.com/blog/2021/12/19/using-emacs-on-windows-11-with-wsl2/
